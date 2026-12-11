@@ -1,0 +1,2 @@
+# ASSIGNMENT-2-ORTECH-S03-G7-
+Industry Talk 2 - ORTECH
