@@ -14,3 +14,8 @@ Log activity
 | 6  |  12/12/2026   | Jia Xuan| Writing | 	What ORTECH is |  Report   |
 | 7  |  12/12/2026   | Jia Xuan| Writing | 	Personal Reflection |  Report   |
 | 8  |  12/12/2026   | Jia Xuan| AI Assistance| 	Asked AI to explain how the ORTECH help customers | explaination of process ORTECH  |
+| 9  | 16/12/2026 | Amir | Research | Reviewed ORTECH talk slides and researched what project management is | Project Management notes |
+| 10 | 16/12/2026 | Amir | Research | Found and read academic papers (Munns and Bjeirmi, 1996; Varajão, Lourenço and Gomes, 2022) | References |
+| 11 | 16/12/2026 | Amir | Writing | Wrote What project management is paragraph and created supporting diagram | Report |
+| 12 | 16/12/2026 | Amir | Writing | Personal Reflection | Report |
+| 13 | 16/12/2026 | Amir | AI Assistance | Asked AI to help paraphrase points and check wording | Report |
