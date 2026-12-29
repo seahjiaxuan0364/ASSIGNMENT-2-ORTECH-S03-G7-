@@ -24,4 +24,10 @@ Log activity
 | 16 | 16/12/2026 | Amir | Writing | Personal Reflection | Report |
 | 17 | 16/12/2026 | Amir | AI Assistance | Asked AI to help paraphrase points and check wording | Report |
 | 18 | 17/12/2026 | Amni | Writing | Personal Reflection | Report |
-| 19 | 17/12/2026 | Siti |
+| 19 | 17/12/2026 | Siti | Writing | Researched the step-by-step Data Engineering process | `report/` |
+| 20 | 17/12/2026 | Siti | Writing | Synthesized research findings with course concepts and structured into clear sections | `report/` |
+| 21 | 17/12/2026 | Siti | Writing | Used AI assistance | `report/` |
+| 22 | 17/12/2026 | Siti | Proofread | Verified and cross-checked AI-refined wording against original research notes| `report/` |
+| 23 | 17/12/2026 | Siti | Formatting | Formatted the final report layout and exported it to PDF. | `report/` |
+| 24 | 17/12/2026 | Siti | Uploading Post on Linkedin | Drafted a concise summary of key takeaways from the report to share on LinkedIn for professional portfolio documentation. |`report/` |
+| 25 | 17/12/2026 | Siti | Published the finalized reflection post on LinkedIn and linked/archived the completed report on GitHub and the E-Portfolio. | LinkedIn & GitHub Pages (`ctnyu2007.github.io`) | `report/` |
